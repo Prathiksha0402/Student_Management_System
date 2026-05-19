@@ -1,0 +1,16 @@
+export { default as User } from "./User.js";
+export { default as Student } from "./Student.js";
+export { default as Course } from "./Course.js";
+export { default as Batch } from "./Batch.js";
+export { default as Fee } from "./Fee.js";
+export { default as Payment } from "./Payment.js";
+export { default as Session } from "./Session.js";
+export { default as Attendance } from "./Attendance.js";
+export { default as Module } from "./Module.js";
+export { default as Progress } from "./Progress.js";
+export { default as Challenge } from "./Challenge.js";
+export { default as Submission } from "./Submission.js";
+export { default as Certificate } from "./Certificate.js";
+export { default as Notification } from "./Notification.js";
+export { default as Enquiry } from "./Enquiry.js";
+export { default as Placement } from "./Placement.js";
